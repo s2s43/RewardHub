@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "364984965226",
+    "project_id": "rewardhub-ab679",
+    "storage_bucket": "rewardhub-ab679.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364984965226:android:8f43639c50698f8e3c9213",
+        "android_client_info": {
+          "package_name": "com.example.rewardhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAYX3QJJniKm7qfIr8Xu1564gLPsTYMAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

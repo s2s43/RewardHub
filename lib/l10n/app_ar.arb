@@ -1,0 +1,42 @@
+{
+  "@@locale": "ar",
+
+  "appTitle": "RewardHub",
+
+  "dashboard": "الرئيسية",
+  "tasks": "المهام",
+  "rewards": "المكافآت",
+  "history": "السجل",
+  "profile": "الملف الشخصي",
+
+  "points": "النقاط",
+  "level": "المستوى",
+  "dailyGoal": "الهدف اليومي",
+  "overview": "نظرة عامة",
+  "recentActivity": "آخر النشاطات",
+  "quickActions": "الإجراءات السريعة",
+  "weeklyPoints": "نقاط الأسبوع",
+
+  "login": "تسجيل الدخول",
+  "register": "إنشاء حساب",
+  "logout": "تسجيل الخروج",
+
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+
+  "welcomeBack": "مرحبًا بعودتك",
+
+  "redeem": "استبدال",
+
+  "locked": "مغلق",
+
+  "yourPoints": "نقاطك",
+
+  "settings": "الإعدادات",
+
+  "language": "اللغة",
+
+  "theme": "المظهر",
+
+  "darkMode": "الوضع الداكن"
+}

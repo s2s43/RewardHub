@@ -1,0 +1,42 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "RewardHub",
+
+  "dashboard": "Dashboard",
+  "tasks": "Tasks",
+  "rewards": "Rewards",
+  "history": "History",
+  "profile": "Profile",
+
+  "points": "Points",
+  "level": "Level",
+  "dailyGoal": "Daily Goal",
+  "overview": "Overview",
+  "recentActivity": "Recent Activity",
+  "quickActions": "Quick Actions",
+  "weeklyPoints": "Weekly Points",
+
+  "login": "Login",
+  "register": "Register",
+  "logout": "Logout",
+
+  "email": "Email",
+  "password": "Password",
+
+  "welcomeBack": "Welcome Back",
+
+  "redeem": "Redeem",
+
+  "locked": "Locked",
+
+  "yourPoints": "Your Points",
+
+  "settings": "Settings",
+
+  "language": "Language",
+
+  "theme": "Theme",
+
+  "darkMode": "Dark Mode"
+}
